@@ -1,0 +1,12 @@
+name: app1
+description: Mon test du chapitre (vidéo partie 2) sur les classes, l'héritage, les Map et l'appel API en Dart.
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ^3.0.0
+
+# http sert pour l'appel API (lib/services/api_services.dart)
+dependencies:
+  http: ^1.2.0
+
