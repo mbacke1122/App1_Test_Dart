@@ -18,7 +18,7 @@ lib/
   models/
     personne.dart      Classe abstraite
     enseignant.dart    Hérite de Personne
-    etudiant.dart      Étudiant et calcul du pourcentage
+    etudiant.dart      Étudiant
   services/
     api_services.dart  Requêtes HTTP
 pubspec.yaml
